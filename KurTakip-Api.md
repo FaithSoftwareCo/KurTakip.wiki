@@ -1,1 +1,1 @@
-KurTakip Api Source:
+### KURTAKIPAPI ### : https://tr.widgets.investing.com/live-currency-cross-rates?theme=lightTheme&hideTitle=true&roundedCorners=true&cols=bid,ask,changePerc,time&pairs=18,66,50655,1&border-color=%23156ca6
